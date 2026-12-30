@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860" role="img" aria-labelledby="title desc">
-<title id="title">gitlee-flow 功能架构</title><desc id="desc">可视化采集编排、统一执行队列、安全试跑和数据治理能力的示意图，不是运行界面截图。</desc>
+<title id="title">web-crawler-flow 功能架构</title><desc id="desc">可视化采集编排、统一执行队列、安全试跑和数据治理能力的示意图，不是运行界面截图。</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1326"/><stop offset="1" stop-color="#111d36"/></linearGradient>
   <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#65a7ff"/><stop offset="1" stop-color="#69e7cb"/></linearGradient>
@@ -17,7 +17,7 @@
 <rect width="1440" height="860" rx="24" fill="url(#grid)"/>
 <g transform="translate(56 42)">
  <rect width="6" height="105" rx="3" fill="url(#accent)"/>
- <text class="tag" x="24" y="19">GITLEE-FLOW / SYSTEM OVERVIEW</text>
+ <text class="tag" x="24" y="19">WEB-CRAWLER-FLOW / SYSTEM OVERVIEW</text>
  <text class="title" x="24" y="70">可视化采集，从编排到可信交付</text>
  <text class="sub" x="24" y="107">JDK 17 · Spring Boot 3.5 · MySQL 8 · Quartz · Docker Compose</text>
  <rect x="1130" y="9" width="194" height="42" rx="21" fill="#142a38" stroke="#3c8c88"/>
@@ -68,12 +68,12 @@
 </g>
 <g transform="translate(56 692)">
  <rect x="0" y="0" width="1328" height="108" rx="16" fill="#101f35" stroke="#3d5276"/>
- <text class="tag" x="24" y="33">03 / VERIFIED</text><text class="tiny" x="24" y="65">master CI #37</text><text class="tiny" x="24" y="90">2026-12-30</text>
+ <text class="tag" x="24" y="33">03 / BASELINE</text><text class="tiny" x="24" y="65">迁移前 CI #37</text><text class="tiny" x="24" y="90">2026-12-30</text>
  <path d="M220 18V90 M500 18V90 M780 18V90 M1060 18V90" stroke="#344b70"/>
  <text class="num" x="360" y="51" text-anchor="middle">321</text><text class="tiny" x="360" y="80" text-anchor="middle">Java 单测</text>
  <text class="num" x="640" y="51" text-anchor="middle">102</text><text class="tiny" x="640" y="80" text-anchor="middle">真实 MySQL 断言</text>
  <text class="num" x="920" y="51" text-anchor="middle">18</text><text class="tiny" x="920" y="80" text-anchor="middle">Compose 断言</text>
  <text class="num" x="1194" y="51" text-anchor="middle" fill="#9ff0d4">PASS</text><text class="tiny" x="1194" y="80" text-anchor="middle">Docker 构建</text>
 </g>
-<text x="1385" y="837" text-anchor="end" font-size="14" fill="#7e9bbe">功能架构示意 · 非实际运行数据 · commit a97841b</text>
+<text x="1385" y="837" text-anchor="end" font-size="14" fill="#7e9bbe">功能架构示意 · 非实际运行数据 · 迁移前基线 a97841b</text>
 </svg>
