@@ -346,15 +346,15 @@
           <p class="desc">
             做它的原因很朴素：爬虫明明是一条流程——发请求、挑数据、清洗、入库、定时再跑——却总要为每条流程重写一遍代码。
             crawler-flow 把这件事搬上画布：<strong>拖拽节点、连线、配参数，不写爬虫代码即可完成网页请求、数据提取、条件循环、结果输出与定时调度</strong>。
-            编辑时有表达式补全和节点调试，执行时有实时日志与节点进度，跑完后可查触发方式、状态、耗时、失败原因和质量报告。新版增加统一执行准入、调度日历、数据中心、平台中心与安全护栏，让流程从设计到运行、验收和治理形成闭环。独立前端采用 React、TypeScript、Semi Design；24 个 React 原生业务路由和一个嵌入 mxGraph 专业画布的编辑器统一在同一工作台内；旧管理地址自动跳转，保留原 XML 格式、节点及业务能力。新版恢复星轨、图标导航、快捷搜索和全宽画布；统一深色站内弹框，支持未保存流程离开提醒及会话草稿恢复。运行详情区分输出、节点与请求日志，数据中心默认展示所有实际返回列并保留字段偏好。
+            编辑时有表达式补全和节点调试，执行时有实时日志与节点进度，跑完后可查触发方式、状态、耗时、失败原因和质量报告。新版增加统一执行准入、调度日历、数据中心、平台中心与安全护栏，让流程从设计到运行、验收和治理形成闭环。独立前端采用 React、TypeScript、Semi Design；24 个 React 原生业务路由和一个嵌入 mxGraph 专业画布的编辑器统一在同一工作台内；旧管理地址自动跳转，保留原 XML 格式、节点及业务能力。新版恢复星轨、图标导航、快捷搜索和全宽画布；统一深色站内弹框，支持未保存流程离开提醒及会话草稿恢复。运行列表固定关键列宽，过长失败信息可查看、复制完整原文；运行详情由同一固定尺寸抽屉承载概览、输出、节点、请求与质量，切换时头部、导航与页脚位置稳定、内容独立滚动。数据中心默认展示所有实际返回列并保留字段偏好。
           </p>
           <div class="feat-grid">
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6 8.2 10.5 16M18 8.2 13.5 16"/></svg></div><div class="ft">可视化编排</div><div class="fd">23 种节点拖拽连线，含网页/API 请求、条件与循环、字段映射、清洗、文件输出、通知等；内置 18 个流程模板，支持撤销、复制和自动布局。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6M16 6l5 6-5 6"/></svg></div><div class="ft">表达式引擎</div><div class="fd">142 个内置函数，支持 CSS、XPath、JSONPath、字符串、列表与日期处理；函数文档可检索，也可通过 Java SPI 扩展。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><div class="ft">多数据源输出</div><div class="fd">支持配置多数据源、SQL 落库、CSV/JSON/XLSX 输出，以及令牌保护的数据出口 API；可按执行批次查看结构化结果。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><div class="ft">AI 中心</div><div class="fd">自然语言生成流程草稿，提供选择器修复、清洗和失败诊断建议；须人工确认。配置模型后使用实际模型，未配置则明确使用本地规则。</div></div>
-            <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg></div><div class="ft">仪表盘与告警中心</div><div class="fd">星轨图为采集流程示意，指标读取实际接口；查看执行趋势、最近运行、落库状态、凭据到期与告警，快捷跳转相关功能。</div></div>
-            <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg></div><div class="ft">调试、续爬与数据出口</div><div class="fd">单节点试运行、检查点续跑与安全试跑；运行详情查看输出、节点增量、脱敏请求日志与质量报告；安全试跑默认最多 10 行、10 次目标请求，不产生正式副作用。</div></div>
+            <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg></div><div class="ft">仪表盘与告警中心</div><div class="fd">星轨图为采集流程示意，指标读取实际接口；看执行趋势、最近运行、落库状态、凭据到期及告警。长流程名和错误不挤压仪表盘表格。</div></div>
+            <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg></div><div class="ft">调试、续爬与数据出口</div><div class="fd">安全试跑由系统注入 <code>__trial</code>，流程可据此缩减多层循环样本；仍有 10 行、10 次目标 HTTP 请求硬上限，拒绝正式写入和通知。支持检查点续跑与临时结果人工验收。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="3.5"/></svg></div><div class="ft">渲染与增量去重</div><div class="fd">浏览器渲染可配置 Playwright，也支持 HTTP 静态方式；增量去重与 upsert 有助于减少重复写入。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2"/><circle cx="12" cy="12" r="3"/></svg></div><div class="ft">选择器与登录态</div><div class="fd">CSS/XPath 测试、匹配预览和健康基线检查；登录凭据加密存储、脱敏展示及到期告警。动态页面公开取样使用隔离上下文及受限网络请求。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="ft">版本、权限与审计</div><div class="fd">保存留版、回滚及软删除恢复；admin/editor/operator/viewer 四角色，租户资源隔离、审计、出站地址校验与生产配置检查。</div></div>
@@ -402,7 +402,7 @@
       <section id="screens">
         <p class="sec-tag reveal">03 / SCREENS</p>
         <h2 class="reveal">新版<span class="grad-text">界面</span></h2>
-        <p class="sec-intro reveal">以下为统一 React 工作台的新版星轨、导航、画布、完整数据、运行详情和站内弹框等前端实截图，全部由隔离的离线演示数据渲染，不代表生产运行结果。点击标签或缩略图切换；架构图为示意。</p>
+        <p class="sec-intro reveal">以下为统一 React 工作台的星轨、画布、固定列宽列表、统一运行详情、完整错误查看、请求日志和安全试跑等前端实截图，均由隔离的离线演示数据渲染，不代表生产运行结果。点击标签或缩略图切换；架构图为示意。</p>
         <div class="glass gallery reveal">
           <div class="gal-tabs" role="tablist" aria-label="界面截图切换" id="galTabs"></div>
           <div class="gal-stage"><img id="galImg" src="assets/crawler-flow/react/dashboard.webp" alt="crawler-flow 星轨仪表盘（离线演示数据）" /></div>
@@ -444,7 +444,7 @@
         <h2 class="reveal">最近在<span class="grad-text">忙什么</span></h2>
         <p class="sec-intro reveal">一张给访客的近况快照，更新于 2026 年 12 月 30 日。</p>
         <div class="now-grid">
-          <div class="now-card reveal"><p class="k">SHIPPING</p><h3>crawler-flow 全面改造</h3><p>12 月 31 日视觉与业务完整性回归合入 main。恢复星轨、紧凑导航、全宽画布与统一弹框，保留完整数据、运行详情及脱敏请求日志。<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52893248790" target="_blank" rel="noopener">PR #3 最终 CI</a> 5/5 全绿：330 项 Java 测试、111 项浏览器测试、102 项真实 MySQL 断言、8 项环境检查、24 项 Compose 断言及 3 项独立真实全链路测试通过，Docker 镜像构建通过，<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52894248505" target="_blank" rel="noopener">main 合并 CI</a> 亦 5/5 全绿。真实外部模型仍需配置密钥后验证。</p></div>
+          <div class="now-card reveal"><p class="k">SHIPPING</p><h3>crawler-flow 全面改造</h3><p>12 月 31 日运行列表和统一详情优化合入 main。长名称及错误不挤压关键列，完整错误可查可复制；同一抽屉内切换概览、输出、请求、节点和质量；小样本试跑可依据系统 <code>__trial</code> 选择采样路径，硬上限不变。<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52905721245" target="_blank" rel="noopener">PR #4 最终 CI</a> 5/5 全绿：331 项 Java 测试、116 项浏览器测试、102 项真实 MySQL 断言、8 项环境检查、24 项 Compose 断言及 3 项独立真实全链路测试通过，Docker 镜像构建通过，<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52907128775" target="_blank" rel="noopener">main 合并 CI</a> 亦 5/5 全绿。真实外部模型仍需配置密钥后验证。</p></div>
           <div class="now-card reveal d1"><p class="k">BUILDING</p><h3>给 Agent 立规矩</h3><p>办公室的派发与验收机制还在打磨：任务怎么拆、标准怎么定、结果怎么核对。规矩立好了，团队才跑得起来。</p></div>
           <div class="now-card reveal d2"><p class="k">TOOLBOX</p><h3>手边的工具箱</h3><p>AI 已经是日常工作流的一部分，跨 Android、Mac 与 iPad 随手切换。下面这些，是出镜率最高的。</p>
             <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">DeepSeek</span><span class="chip">Grok</span><span class="chip">千问</span><span class="chip">豆包</span><span class="chip">WorkBuddy</span><span class="chip">UX Pilot</span></div>
@@ -552,14 +552,14 @@
     "tab": "仪表盘",
     "src": "assets/crawler-flow/react/dashboard.webp",
     "title": "星轨仪表盘 · DATA ORBIT",
-    "desc": "恢复原版星轨视觉、实时统计、运行趋势和告警快捷入口。轨迹仅为示意，非实时地理流量。离线演示数据。",
+    "desc": "星轨视觉、实时统计、运行趋势及告警入口；最近执行列宽受控。轨迹仅为示意，非实时地理流量。离线演示数据。",
     "alt": "crawler-flow 星轨仪表盘（离线演示数据）"
   },
   {
     "tab": "流程列表",
     "src": "assets/crawler-flow/react/workflow.webp",
     "title": "React 爬虫管理",
-    "desc": "紧凑图标导航、分页筛选、收藏、创建时间、执行历史与最近结果直链。离线演示数据。",
+    "desc": "分页筛选、收藏、创建时间、运行历史，长名称及标签有空间边界。离线演示数据。",
     "alt": "crawler-flow React 爬虫管理（离线演示数据）"
   },
   {
@@ -593,29 +593,50 @@
   {
     "tab": "运行记录",
     "src": "assets/crawler-flow/react/executions.webp",
-    "title": "React 运行记录",
-    "desc": "筛选、失败归因、落库行数与状态、详情和请求日志直链、安全续跑。离线演示数据。",
+    "title": "运行记录 · 固定关键列宽",
+    "desc": "长名称不被挤成竖排，失败信息简述、查看完整原文；保留落库状态、失败真实归因和安全续跑。离线演示数据。",
     "alt": "crawler-flow React 运行记录（离线演示数据）"
+  },
+  {
+    "tab": "完整错误",
+    "src": "assets/crawler-flow/react/execution-error.webp",
+    "title": "失败归因 · 完整原文可复制",
+    "desc": "列表简述不改真实状态及错误；深色详情保留完整多行诊断，支持复制原始错误。离线演示数据。",
+    "alt": "crawler-flow 查看及复制完整错误（离线演示数据）"
   },
   {
     "tab": "运行详情",
     "src": "assets/crawler-flow/react/execution-detail.webp",
-    "title": "运行详情 · 完整输出与节点信息",
-    "desc": "紧凑时间、状态、耗时和落库信息；可切换输出、节点明细、请求日志及质量报告。离线演示数据。",
+    "title": "统一运行详情 · 固定尺寸抽屉",
+    "desc": "概览、输出、节点、请求、质量及适用的检查点在同一抽屉切换，头部、导航、页脚固定，内容独立滚动。离线演示数据。",
     "alt": "crawler-flow 运行详情（离线演示数据）"
+  },
+  {
+    "tab": "输出结果",
+    "src": "assets/crawler-flow/react/execution-results.webp",
+    "title": "统一运行详情 · 分页输出结果",
+    "desc": "在相同尺寸抽屉展示完整字段、分页及下载结果，保留实际落库状态。离线演示数据。",
+    "alt": "crawler-flow 统一抽屉输出结果（离线演示数据）"
   },
   {
     "tab": "请求日志",
     "src": "assets/crawler-flow/react/execution-requests.webp",
-    "title": "请求日志 · 脱敏响应与原始迭代",
-    "desc": "按节点与迭代检查已脱敏请求，方法、状态和耗时保持可读，长 URL 可完整复制；响应不执行脚本。离线演示数据。",
+    "title": "统一运行详情 · 请求日志",
+    "desc": "保持同一抽屉尺寸，按节点与迭代查看脱敏请求；方法、状态、耗时不拆字，可复制 URL 和响应。离线演示数据。",
     "alt": "crawler-flow 请求日志（离线演示数据）"
+  },
+  {
+    "tab": "安全试跑",
+    "src": "assets/crawler-flow/react/safe-trial.webp",
+    "title": "安全试跑 · 临时结果与硬上限",
+    "desc": "流程可根据系统注入 __trial 选择小样本路径；请求与输出硬上限仍生效，临时结果不进入正式数据中心。此截图演示触达上限的部分成功记录。离线演示数据。",
+    "alt": "crawler-flow 安全试跑临时结果（离线演示数据）"
   },
   {
     "tab": "批量续跑",
     "src": "assets/crawler-flow/react/batch-resume.webp",
     "title": "批量续跑预检",
-    "desc": "先检查选中记录的续跑资格，再人工确认、查看逐条结果及导出。离线演示数据。",
+    "desc": "预检、人工确认、逐条结果与导出；长流程名及错误不挤压表格。离线演示数据。",
     "alt": "crawler-flow 批量续跑预检（离线演示数据）"
   },
   {
@@ -650,7 +671,7 @@
     "tab": "分离架构",
     "src": "assets/crawler-flow/react/overview.svg",
     "title": "前后端分离功能架构",
-    "desc": "统一 React 工作台、Nginx、Spring Boot、执行引擎和持久化关系；视觉与数据完整性回归。此图为功能示意。",
+    "desc": "统一 React 工作台、Nginx、Spring Boot、执行引擎和持久化关系；固定尺寸运行详情和安全试跑回归。此图为功能示意。",
     "alt": "crawler-flow 前后端分离架构"
   }
 ];
