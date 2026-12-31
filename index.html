@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="ClarGrain的个人主页：前后端分离的可视化爬虫与数据自动化平台 crawler-flow，统一 React 工作台，具备星轨仪表盘、流程编排、执行队列、运行详情、数据中心、AI 辅助和租户管理，以及 Agent 办公室。" />
+    <meta name="description" content="ClarGrain的个人主页：前后端分离的可视化爬虫与数据自动化平台 crawler-flow，统一 React 工作台，具备星轨仪表盘、流程编排、执行队列、运行详情、数据中心实时监控、AI 辅助和租户管理，以及 Agent 办公室。" />
     <link rel="icon" href="data:," />
     <title>ClarGrain — 造工具，也组建 AI 团队</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -346,7 +346,7 @@
           <p class="desc">
             做它的原因很朴素：爬虫明明是一条流程——发请求、挑数据、清洗、入库、定时再跑——却总要为每条流程重写一遍代码。
             crawler-flow 把这件事搬上画布：<strong>拖拽节点、连线、配参数，不写爬虫代码即可完成网页请求、数据提取、条件循环、结果输出与定时调度</strong>。
-            编辑时有表达式补全和节点调试，执行时有实时日志与节点进度，跑完后可查触发方式、状态、耗时、失败原因和质量报告。新版增加统一执行准入、调度日历、数据中心、平台中心与安全护栏，让流程从设计到运行、验收和治理形成闭环。独立前端采用 React、TypeScript、Semi Design；24 个 React 原生业务路由和一个嵌入 mxGraph 专业画布的编辑器统一在同一工作台内；旧管理地址自动跳转，保留原 XML 格式、节点及业务能力。新版恢复星轨、图标导航、快捷搜索和全宽画布；统一深色站内弹框，支持未保存流程离开提醒及会话草稿恢复。运行列表固定关键列宽，过长失败信息可查看、复制完整原文；运行详情由同一固定尺寸抽屉承载概览、输出、节点、请求与质量，切换时头部、导航与页脚位置稳定、内容独立滚动。数据中心默认展示所有实际返回列并保留字段偏好。
+            编辑时有表达式补全和节点调试，执行时有实时日志与节点进度，跑完后可查触发方式、状态、耗时、失败原因和质量报告。新版增加统一执行准入、调度日历、数据中心、平台中心与安全护栏，让流程从设计到运行、验收和治理形成闭环。独立前端采用 React、TypeScript、Semi Design；24 个 React 原生业务路由和一个嵌入 mxGraph 专业画布的编辑器统一在同一工作台内；旧管理地址自动跳转，保留原 XML 格式、节点及业务能力。新版恢复星轨、图标导航、快捷搜索和全宽画布；统一深色站内弹框，支持未保存流程离开提醒及会话草稿恢复。运行列表固定关键列宽，过长失败信息可查看、复制完整原文；运行详情由同一固定尺寸抽屉承载概览、输出、节点、请求与质量，切换时头部、导航与页脚位置稳定、内容独立滚动。数据中心默认展示所有实际返回列并保留字段偏好；通用实时监控每 120 秒自动跟随最新正式成功且已落库的执行批次，不把失败、试跑或空结果覆盖到已显示数据上，读取异常保留上次有效快照，支持暂停与历史批次查看。
           </p>
           <div class="feat-grid">
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6 8.2 10.5 16M18 8.2 13.5 16"/></svg></div><div class="ft">可视化编排</div><div class="fd">23 种节点拖拽连线，含网页/API 请求、条件与循环、字段映射、清洗、文件输出、通知等；内置 18 个流程模板，支持撤销、复制和自动布局。</div></div>
@@ -359,7 +359,7 @@
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2"/><circle cx="12" cy="12" r="3"/></svg></div><div class="ft">选择器与登录态</div><div class="fd">CSS/XPath 测试、匹配预览和健康基线检查；登录凭据加密存储、脱敏展示及到期告警。动态页面公开取样使用隔离上下文及受限网络请求。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="ft">版本、权限与审计</div><div class="fd">保存留版、回滚及软删除恢复；admin/editor/operator/viewer 四角色，租户资源隔离、审计、出站地址校验与生产配置检查。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 14h5m3-1 3 2-3 2z"/></svg></div><div class="ft">任务中心与调度日历</div><div class="fd">手动、定时及 API 等执行共享准入限制。任务中心支持暂停、恢复、取消和等待队列置顶；日历预览计划、时区、节假日与补偿策略。</div></div>
-            <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4m0 16h16M8 16v-4m4 4V8m4 8V5m4 11v-6"/></svg></div><div class="ft">数据中心与质量</div><div class="fd">数据集汇总、批次对比、完整字段、列偏好、质量验收和限定列导出；长表格在自身范围滚动，保留实际结果与落库状态。</div></div>
+            <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4m0 16h16M8 16v-4m4 4V8m4 8V5m4 11v-6"/></svg></div><div class="ft">数据中心与质量</div><div class="fd">数据集汇总、批次对比、完整字段、列偏好、质量验收和限定列导出；长表格在自身范围滚动。实时模式每 2 分钟跟随已落库成功批次，支持暂停和历史查看；识别金融行情字段时优先核心列，保留代码前导零、红涨绿跌与字段偏好。</div></div>
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M17.5 14v7M14 17.5h7"/></svg></div><div class="ft">平台中心与流程市场</div><div class="fd">多租户管理、用量估算、血缘导出、推送设备、流程与插件条目市场。派发进入真实执行队列；Worker 登记与心跳不代表支持指定远程节点。</div></div>
           </div>
           <div class="stack" aria-label="技术栈">
@@ -402,7 +402,7 @@
       <section id="screens">
         <p class="sec-tag reveal">03 / SCREENS</p>
         <h2 class="reveal">新版<span class="grad-text">界面</span></h2>
-        <p class="sec-intro reveal">以下为统一 React 工作台的星轨、画布、固定列宽列表、统一运行详情、完整错误查看、请求日志和安全试跑等前端实截图，均由隔离的离线演示数据渲染，不代表生产运行结果。点击标签或缩略图切换；架构图为示意。</p>
+        <p class="sec-intro reveal">以下为统一 React 工作台的星轨、画布、固定列宽列表、统一运行详情、完整错误查看、请求日志、安全试跑和实时监控等前端实截图，均由隔离的离线演示数据渲染，不代表生产运行结果。点击标签或缩略图切换；架构图为示意。</p>
         <div class="glass gallery reveal">
           <div class="gal-tabs" role="tablist" aria-label="界面截图切换" id="galTabs"></div>
           <div class="gal-stage"><img id="galImg" src="assets/crawler-flow/react/dashboard.webp" alt="crawler-flow 星轨仪表盘（离线演示数据）" /></div>
@@ -444,7 +444,7 @@
         <h2 class="reveal">最近在<span class="grad-text">忙什么</span></h2>
         <p class="sec-intro reveal">一张给访客的近况快照，更新于 2026 年 12 月 30 日。</p>
         <div class="now-grid">
-          <div class="now-card reveal"><p class="k">SHIPPING</p><h3>crawler-flow 全面改造</h3><p>12 月 31 日运行列表和统一详情优化合入 main。长名称及错误不挤压关键列，完整错误可查可复制；同一抽屉内切换概览、输出、请求、节点和质量；小样本试跑可依据系统 <code>__trial</code> 选择采样路径，硬上限不变。<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52905721245" target="_blank" rel="noopener">PR #4 最终 CI</a> 5/5 全绿：331 项 Java 测试、116 项浏览器测试、102 项真实 MySQL 断言、8 项环境检查、24 项 Compose 断言及 3 项独立真实全链路测试通过，Docker 镜像构建通过，<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52907128775" target="_blank" rel="noopener">main 合并 CI</a> 亦 5/5 全绿。真实外部模型仍需配置密钥后验证。</p></div>
+          <div class="now-card reveal"><p class="k">SHIPPING</p><h3>crawler-flow 全面改造</h3><p>12 月 31 日运行列表和统一详情优化合入 main。长名称及错误不挤压关键列，完整错误可查可复制；同一抽屉内切换概览、输出、请求、节点和质量；小样本试跑可依据系统 <code>__trial</code> 选择采样路径，硬上限不变。数据中心实时监控新增 120 秒刷新、有效正式批次跟随、暂停与历史切换，并支持金融核心字段布局。<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52908228011" target="_blank" rel="noopener">PR #5 最终 CI</a> 5/5 全绿：331 项 Java 测试、117 项浏览器测试、102 项真实 MySQL 断言、8 项环境检查、24 项 Compose 断言及 3 项独立真实全链路测试通过，Docker 镜像构建通过，<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52910795925" target="_blank" rel="noopener">main 合并 CI</a> 亦 5/5 全绿。真实外部模型仍需配置密钥后验证。</p></div>
           <div class="now-card reveal d1"><p class="k">BUILDING</p><h3>给 Agent 立规矩</h3><p>办公室的派发与验收机制还在打磨：任务怎么拆、标准怎么定、结果怎么核对。规矩立好了，团队才跑得起来。</p></div>
           <div class="now-card reveal d2"><p class="k">TOOLBOX</p><h3>手边的工具箱</h3><p>AI 已经是日常工作流的一部分，跨 Android、Mac 与 iPad 随手切换。下面这些，是出镜率最高的。</p>
             <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">DeepSeek</span><span class="chip">Grok</span><span class="chip">千问</span><span class="chip">豆包</span><span class="chip">WorkBuddy</span><span class="chip">UX Pilot</span></div>
@@ -654,6 +654,20 @@
     "alt": "crawler-flow 采集数据中心（离线演示数据）"
   },
   {
+    "tab": "实时监控",
+    "src": "assets/crawler-flow/react/live-monitor.webp",
+    "title": "通用实时监控 · 自动跟随有效批次",
+    "desc": "每 2 分钟检查最新正式成功且已落库的批次，展示上次刷新及批次时间；空结果、失败、试跑或读取错误不覆盖已有有效数据。暂停或历史选择退出实时跟随。离线演示数据。",
+    "alt": "crawler-flow 通用实时批次监控（离线演示数据）"
+  },
+  {
+    "tab": "金融字段",
+    "src": "assets/crawler-flow/react/live-market.webp",
+    "title": "实时监控 · 金融核心字段布局",
+    "desc": "匹配金融行情字段时，优先展示排名、代码、名称、现价和涨跌幅，保留前导零、价格变化颜色及用户列偏好。全为虚构示例和离线演示数据，非真实行情。",
+    "alt": "crawler-flow 金融核心字段布局（离线演示数据，非真实行情）"
+  },
+  {
     "tab": "平台治理",
     "src": "assets/crawler-flow/react/platform.webp",
     "title": "多租户平台治理",
@@ -671,7 +685,7 @@
     "tab": "分离架构",
     "src": "assets/crawler-flow/react/overview.svg",
     "title": "前后端分离功能架构",
-    "desc": "统一 React 工作台、Nginx、Spring Boot、执行引擎和持久化关系；固定尺寸运行详情和安全试跑回归。此图为功能示意。",
+    "desc": "统一 React 工作台、Nginx、Spring Boot、执行引擎和持久化关系；运行详情、安全试跑及实时批次监控。此图为功能示意。",
     "alt": "crawler-flow 前后端分离架构"
   }
 ];
