@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-labelledby="title desc">
-<title id="title">CrawlerFlow 前后端分离架构</title><desc id="desc">React 独立前端通过同源 Nginx 访问 Spring Boot Web API 与 WebSocket，后端 Core 与 API SPI 访问 MySQL 和持久化文件卷。兼容工作台保留原流程格式。</desc>
+<title id="title">CrawlerFlow 前后端分离架构</title><desc id="desc">React 独立前端通过同源 Nginx 访问 Spring Boot Web API 与 WebSocket，后端 Core 与 API SPI 访问 MySQL 和持久化文件卷。统一 React 工作台内含专业画布，保留原流程格式。</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111d"/><stop offset="1" stop-color="#10162a"/></linearGradient>
  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#3d6790" stroke-width="1" opacity=".15"/></pattern>
@@ -9,11 +9,11 @@
 </defs>
 <rect width="1440" height="900" rx="24" fill="url(#bg)"/><rect width="1440" height="900" fill="url(#grid)"/>
 <text x="54" y="44" class="eyebrow">CRAWLER-FLOW / DECOUPLED ARCHITECTURE</text><text x="54" y="98" class="title">独立前端 · 独立后端 · 同源交付</text>
-<text x="54" y="133" class="sub">React SPA + Spring Boot REST API / WebSocket · 第一阶段渐进迁移</text>
+<text x="54" y="133" class="sub">React SPA + Spring Boot REST API / WebSocket · 统一 React 工作台</text>
 <rect class="card" x="55" y="180" width="500" height="244" rx="20"/><rect x="55" y="180" width="500" height="5" rx="2" fill="url(#accent)"/>
 <text x="79" y="220" class="eyebrow">01 / FRONTEND</text><text x="79" y="258" class="label">crawler-flow-frontend</text>
 <text x="79" y="294" class="detail">React 18 · TypeScript · Vite · Semi Design</text><text x="79" y="327" class="detail">Zustand · Router · Axios</text>
-<rect class="pill" x="79" y="352" rx="10" width="215" height="38"/><text class="pilltext" x="98" y="377">16 个原生业务模块</text><rect class="pill" x="307" y="352" rx="10" width="222" height="38"/><text class="pilltext" x="324" y="377">mxGraph / XML 兼容</text>
+<rect class="pill" x="79" y="352" rx="10" width="215" height="38"/><text class="pilltext" x="98" y="377">24 个原生业务路由</text><rect class="pill" x="307" y="352" rx="10" width="222" height="38"/><text class="pilltext" x="324" y="377">mxGraph 专业画布</text>
 <path class="arrow" d="M555 298H632"/><rect class="card" x="632" y="226" width="180" height="144" rx="17"/>
 <text x="652" y="261" class="eyebrow">02 / GATEWAY</text><text x="657" y="299" class="label">Nginx</text><text x="652" y="330" class="detail">同源反向代理</text>
 <path class="arrow" d="M812 298H890"/>
@@ -23,9 +23,9 @@
 <rect class="pill" x="915" y="352" width="444" height="38" rx="10"/><text class="pilltext" x="936" y="377">会话 · CSRF · 租户隔离 · 参数校验</text>
 <path class="arrow" d="M1138 424V474"/>
 <rect class="card" x="890" y="474" width="495" height="160" rx="20"/><text x="915" y="513" class="eyebrow">04 / CORE &amp; SPI</text><text x="915" y="554" class="label">crawler-flow-core / api</text><text x="915" y="592" class="detail">23 种节点 · 执行引擎 · Quartz · 插件</text>
-<rect class="card" x="55" y="474" width="758" height="160" rx="20"/><text x="79" y="513" class="eyebrow">COMPATIBILITY</text><text x="79" y="554" class="label">保留原有业务能力</text><text x="79" y="590" class="detail">原版高级操作入口 · 原有流程 XML · 数据与文件持久化</text>
+<rect class="card" x="55" y="474" width="758" height="160" rx="20"/><text x="79" y="513" class="eyebrow">UNIFIED WORKBENCH</text><text x="79" y="554" class="label">单一工作台 · 保留原有能力</text><text x="79" y="590" class="detail">旧管理地址自动跳转 · 原有流程 XML · 数据与文件持久化</text>
 <path class="arrow" d="M1138 634V676"/><rect class="card" x="890" y="676" width="495" height="128" rx="20"/><text x="915" y="718" class="eyebrow">05 / PERSISTENCE</text><text x="915" y="758" class="label">MySQL 8 + artifacts 文件卷</text>
 <rect x="55" y="676" width="758" height="128" rx="20" fill="#10273a" stroke="#397c91"/>
-<text x="79" y="717" class="eyebrow">LOCAL VALIDATION</text><text x="79" y="758" class="detail">321 Java 单测 · 81 兼容浏览器回归 · 5 React 冒烟</text>
-<text x="55" y="859" class="foot">功能架构示意 · 非生产运行数据 · 独立部署与渐进迁移</text>
+<text x="79" y="717" class="eyebrow">CI VALIDATION / PR #2</text><text x="79" y="754" class="detail">323 Java 测试 · 88 浏览器测试 · 真实全链路验收</text><text x="79" y="783" class="foot">102 MySQL 断言 · 8 环境检查 · 24 Compose 断言 · 5/5 全绿</text>
+<text x="55" y="859" class="foot">功能架构示意 · 非生产运行数据 · 独立部署与统一工作台</text>
 </svg>

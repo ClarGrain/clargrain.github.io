@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="ClarGrain的个人主页：前后端分离的可视化爬虫与数据自动化平台 crawler-flow，集成流程编排、执行队列、任务与数据中心、AI 辅助和租户管理，以及 Agent 办公室。" />
+    <meta name="description" content="ClarGrain的个人主页：前后端分离的可视化爬虫与数据自动化平台 crawler-flow，统一 React 工作台，集成流程编排、执行队列、任务与数据中心、AI 辅助和租户管理，以及 Agent 办公室。" />
     <link rel="icon" href="data:," />
     <title>ClarGrain — 造工具，也组建 AI 团队</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -294,7 +294,7 @@
             <h1>我是 <span class="grad-text">ClarGrain</span>。<br />造工具的人，<br />也在组建 <span class="grad-text">AI 团队</span>。</h1>
             <p class="lede">
               我的代表作是可视化爬虫流程编排平台 <strong>crawler-flow</strong>——拖拽节点画出抓取流程，
-              不写爬虫代码，也能把请求、提取、清洗、输出与定时调度连成自动化流程，再通过任务中心和数据中心管理执行与结果。独立 React 工作台与 Spring Boot 后端同源通信，原有流程编辑器保留兼容；
+              不写爬虫代码，也能把请求、提取、清洗、输出与定时调度连成自动化流程，再通过任务中心和数据中心管理执行与结果。统一 React 工作台与 Spring Boot 后端同源通信，内置 mxGraph 专业流程编辑器，无需切换原版工作台；
               现在，我把同样的想法用在 AI 身上，给六个 Agent 一间办公室。
             </p>
             <div class="cta-row">
@@ -335,7 +335,7 @@
       <section id="projects">
         <p class="sec-tag reveal">02 / PROJECTS</p>
         <h2 class="reveal">代表作 <span class="grad-text">crawler-flow</span></h2>
-        <p class="sec-intro reveal">如果只留一个项目介绍自己，我会选它。它把我对工具的理解，几乎都装进去了——2026 年 12 月，它从可视化爬虫工具进一步发展为一站式数据自动化工作台，现已完成前后端独立工程的第一阶段改造。</p>
+        <p class="sec-intro reveal">如果只留一个项目介绍自己，我会选它。它把我对工具的理解，几乎都装进去了——2026 年 12 月，它从可视化爬虫工具进一步发展为一站式数据自动化工作台，现已完成前后端分离、管理页面原生化及工作台统一改造。</p>
         <article class="glass project reveal">
           <div class="project-top">
             <h3>crawler-<span class="grad-text">flow</span></h3>
@@ -346,7 +346,7 @@
           <p class="desc">
             做它的原因很朴素：爬虫明明是一条流程——发请求、挑数据、清洗、入库、定时再跑——却总要为每条流程重写一遍代码。
             crawler-flow 把这件事搬上画布：<strong>拖拽节点、连线、配参数，不写爬虫代码即可完成网页请求、数据提取、条件循环、结果输出与定时调度</strong>。
-            编辑时有表达式补全和节点调试，执行时有实时日志与节点进度，跑完后可查触发方式、状态、耗时、失败原因和质量报告。新版增加统一执行准入、调度日历、数据中心、平台中心与安全护栏，让流程从设计到运行、验收和治理形成闭环。独立前端采用 React、TypeScript、Semi Design；16 个原生业务模块与完整 mxGraph 兼容画布、原版高级功能入口并行，保留原有 XML 流程与数据。
+            编辑时有表达式补全和节点调试，执行时有实时日志与节点进度，跑完后可查触发方式、状态、耗时、失败原因和质量报告。新版增加统一执行准入、调度日历、数据中心、平台中心与安全护栏，让流程从设计到运行、验收和治理形成闭环。独立前端采用 React、TypeScript、Semi Design；24 个 React 原生业务路由和一个嵌入 mxGraph 专业画布的编辑器统一在同一工作台内；旧管理地址自动跳转，保留原 XML 格式、节点及业务能力。
           </p>
           <div class="feat-grid">
             <div class="feat"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6 8.2 10.5 16M18 8.2 13.5 16"/></svg></div><div class="ft">可视化编排</div><div class="fd">23 种节点拖拽连线，含网页/API 请求、条件与循环、字段映射、清洗、文件输出、通知等；内置 18 个流程模板，支持撤销、复制和自动布局。</div></div>
@@ -368,7 +368,7 @@
             <span class="chip">React 18</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Semi Design</span><span class="chip">Zustand</span><span class="chip">React Router</span><span class="chip">Axios</span><span class="chip">WebSocket</span><span class="chip">mxGraph（兼容）</span><span class="chip">Nginx</span><span class="chip">Docker Compose</span>
           </div>
           <div class="project-foot">
-            <span class="meta">React 前端 + api / core / server <b>独立后端</b></span>
+            <span class="meta">25 个工作台路由（24 个原生页 + 专业画布） · <b>独立前后端</b></span>
             <span class="meta"><b>23 种节点 / 142 个内置函数 / 18 个模板</b></span>
             <span class="meta">since 2019 · <b>reborn 2026.12</b></span>
             <a class="btn primary" href="https://github.com/ClarGrain/crawler-flow" target="_blank" rel="noopener">仓库与部署文档 ↗</a>
@@ -402,7 +402,7 @@
       <section id="screens">
         <p class="sec-tag reveal">03 / SCREENS</p>
         <h2 class="reveal">新版<span class="grad-text">界面</span></h2>
-        <p class="sec-intro reveal">以下是独立 React 工作台与原版高级功能兼容页的真实前端截图，均为隔离演示数据，不代表生产运行结果。点击标签或缩略图切换；架构图为示意。</p>
+        <p class="sec-intro reveal">以下是统一 React 工作台的当前版本真实前端截图，均通过隔离的离线演示数据渲染，不代表生产运行结果。点击标签或缩略图切换；架构图为示意。</p>
         <div class="glass gallery reveal">
           <div class="gal-tabs" role="tablist" aria-label="界面截图切换" id="galTabs"></div>
           <div class="gal-stage"><img id="galImg" src="assets/crawler-flow/react/dashboard.webp" alt="crawler-flow 当前前端仪表盘（离线演示数据）" /></div>
@@ -444,7 +444,7 @@
         <h2 class="reveal">最近在<span class="grad-text">忙什么</span></h2>
         <p class="sec-intro reveal">一张给访客的近况快照，更新于 2026 年 12 月 30 日。</p>
         <div class="now-grid">
-          <div class="now-card reveal"><p class="k">SHIPPING</p><h3>crawler-flow 全面改造</h3><p>12 月 30 日完成生产可靠性与租户权限等改进合入，并将项目统一命名为 crawler-flow。前后端独立工程与 React 工作台第一阶段上线；保留原版完整功能入口，继续推进高级功能原生化。构建及测试记录可在 <a href="https://github.com/ClarGrain/crawler-flow/actions" target="_blank" rel="noopener">GitHub Actions</a> 查看；真实模型仍需配置密钥后验证。</p></div>
+          <div class="now-card reveal"><p class="k">SHIPPING</p><h3>crawler-flow 全面改造</h3><p>12 月 31 日统一 React 工作台改造合入 main，24 个原生业务路由和专业编辑画布纳入同一入口。<a href="https://github.com/ClarGrain/crawler-flow/actions/runs/52878265875" target="_blank" rel="noopener">PR #2 最终 CI</a> 5/5 全绿：323 项 Java 测试、88 项浏览器测试、102 项真实 MySQL 断言、8 项环境检查与 24 项 Compose 断言全部通过，并完成真实 MySQL、Spring Boot、React 全链路验收。真实外部模型仍需配置密钥后验证。</p></div>
           <div class="now-card reveal d1"><p class="k">BUILDING</p><h3>给 Agent 立规矩</h3><p>办公室的派发与验收机制还在打磨：任务怎么拆、标准怎么定、结果怎么核对。规矩立好了，团队才跑得起来。</p></div>
           <div class="now-card reveal d2"><p class="k">TOOLBOX</p><h3>手边的工具箱</h3><p>AI 已经是日常工作流的一部分，跨 Android、Mac 与 iPad 随手切换。下面这些，是出镜率最高的。</p>
             <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">DeepSeek</span><span class="chip">Grok</span><span class="chip">千问</span><span class="chip">豆包</span><span class="chip">WorkBuddy</span><span class="chip">UX Pilot</span></div>
@@ -565,9 +565,9 @@
   {
     "tab": "流程编辑器",
     "src": "assets/crawler-flow/react/editor.webp",
-    "title": "React + mxGraph 兼容画布",
-    "desc": "在 React 工作台中保留原 XML、23 种节点、工具与调试。 离线演示数据。",
-    "alt": "crawler-flow React + mxGraph 兼容画布（离线演示数据）"
+    "title": "统一工作台 · mxGraph 专业画布",
+    "desc": "在 React 工作台中保留原 XML、23 种节点、工具和调试，不切换独立工作台。离线演示数据。",
+    "alt": "crawler-flow React 工作台与 mxGraph 专业画布（离线演示数据）"
   },
   {
     "tab": "任务中心",
@@ -591,45 +591,45 @@
     "alt": "crawler-flow React 运行记录（离线演示数据）"
   },
   {
-    "tab": "批量续跑（兼容）",
-    "src": "assets/crawler-flow/batch-resume.webp",
-    "title": "批量续跑预检 · 完整兼容页",
-    "desc": "先检查选中记录的续跑资格，再人工确认、查看逐条结果及导出。 此图为保留的原版兼容页。",
+    "tab": "批量续跑",
+    "src": "assets/crawler-flow/react/batch-resume.webp",
+    "title": "批量续跑预检",
+    "desc": "先检查选中记录的续跑资格，再人工确认、查看逐条结果及导出。离线演示数据。",
     "alt": "crawler-flow 批量续跑预检（离线演示数据）"
   },
   {
-    "tab": "调度冲突（兼容）",
-    "src": "assets/crawler-flow/calendar-conflicts.webp",
-    "title": "同刻调度冲突 · 完整兼容页",
-    "desc": "展开冲突时间、涉及流程与时区，辅助错峰调度。 此图为保留的原版兼容页。",
+    "tab": "调度冲突",
+    "src": "assets/crawler-flow/react/calendar-conflicts.webp",
+    "title": "同刻调度冲突",
+    "desc": "展开冲突时间、涉及流程与时区，辅助错峰调度。离线演示数据。",
     "alt": "crawler-flow 同刻调度冲突（离线演示数据）"
   },
   {
-    "tab": "数据中心（兼容）",
-    "src": "assets/crawler-flow/data-center.webp",
-    "title": "采集数据中心 · 完整兼容页",
-    "desc": "批次数据查询、筛选、比较与导出。 此图为保留的原版兼容页。",
+    "tab": "数据中心",
+    "src": "assets/crawler-flow/react/data-center.webp",
+    "title": "采集数据中心",
+    "desc": "批次数据查询、筛选、比较、质量验收与导出。离线演示数据。",
     "alt": "crawler-flow 采集数据中心（离线演示数据）"
   },
   {
-    "tab": "平台治理（兼容）",
-    "src": "assets/crawler-flow/platform.webp",
-    "title": "多租户平台治理 · 完整兼容页",
-    "desc": "租户、配额、Worker 登记及统一队列派发入口；登记不代表定向远端执行。 此图为保留的原版兼容页。",
+    "tab": "平台治理",
+    "src": "assets/crawler-flow/react/platform.webp",
+    "title": "多租户平台治理",
+    "desc": "租户、配额、Worker 登记及统一队列派发入口；登记不代表定向远端执行。离线演示数据。",
     "alt": "crawler-flow 多租户平台治理（离线演示数据）"
   },
   {
-    "tab": "AI 中心（兼容）",
-    "src": "assets/crawler-flow/ai.webp",
-    "title": "AI 辅助流程设计 · 完整兼容页",
-    "desc": "模型配置、规则辅助和自然语言生成流程，演示建议仅为隔离样例。 此图为保留的原版兼容页。",
+    "tab": "AI 中心",
+    "src": "assets/crawler-flow/react/ai.webp",
+    "title": "AI 辅助流程设计",
+    "desc": "模型配置、规则辅助和自然语言生成流程；所有生成、修复与策略应用须人工核对。离线演示数据，非真实模型输出。",
     "alt": "crawler-flow AI 辅助流程设计（离线演示数据）"
   },
   {
     "tab": "分离架构",
     "src": "assets/crawler-flow/react/overview.svg",
     "title": "前后端分离功能架构",
-    "desc": "React、Nginx、Spring Boot、执行引擎和持久化关系；第一阶段保留高级操作兼容。此图为功能示意。",
+    "desc": "统一 React 工作台、Nginx、Spring Boot、执行引擎和持久化关系。此图为功能示意。",
     "alt": "crawler-flow 前后端分离架构"
   }
 ];
