@@ -23,9 +23,9 @@
 <rect class="pill" x="915" y="352" width="444" height="38" rx="10"/><text class="pilltext" x="936" y="377">会话 · CSRF · 租户隔离 · 参数校验</text>
 <path class="arrow" d="M1138 424V474"/>
 <rect class="card" x="890" y="474" width="495" height="160" rx="20"/><text x="915" y="513" class="eyebrow">04 / CORE &amp; SPI</text><text x="915" y="554" class="label">crawler-flow-core / api</text><text x="915" y="592" class="detail">23 种节点 · 执行引擎 · Quartz · 插件</text>
-<rect class="card" x="55" y="474" width="758" height="160" rx="20"/><text x="79" y="513" class="eyebrow">UNIFIED WORKBENCH</text><text x="79" y="554" class="label">单一工作台 · 保留原有能力</text><text x="79" y="590" class="detail">旧管理地址自动跳转 · 原有流程 XML · 数据与文件持久化</text>
+<rect class="card" x="55" y="474" width="758" height="160" rx="20"/><text x="79" y="513" class="eyebrow">UNIFIED WORKBENCH</text><text x="79" y="554" class="label">单一工作台 · 保留原有能力</text><text x="79" y="590" class="detail">星轨仪表盘 · 完整运行详情 · 全字段数据与持久化</text>
 <path class="arrow" d="M1138 634V676"/><rect class="card" x="890" y="676" width="495" height="128" rx="20"/><text x="915" y="718" class="eyebrow">05 / PERSISTENCE</text><text x="915" y="758" class="label">MySQL 8 + artifacts 文件卷</text>
 <rect x="55" y="676" width="758" height="128" rx="20" fill="#10273a" stroke="#397c91"/>
-<text x="79" y="717" class="eyebrow">CI VALIDATION / PR #2</text><text x="79" y="754" class="detail">323 Java 测试 · 88 浏览器测试 · 真实全链路验收</text><text x="79" y="783" class="foot">102 MySQL 断言 · 8 环境检查 · 24 Compose 断言 · 5/5 全绿</text>
+<text x="79" y="717" class="eyebrow">CI VALIDATION / PR #3</text><text x="79" y="754" class="detail">330 Java 测试 · 111 浏览器测试 · 3 真实全链路</text><text x="79" y="783" class="foot">102 MySQL 断言 · 8 环境检查 · 24 Compose 断言 · 5/5 全绿</text>
 <text x="55" y="859" class="foot">功能架构示意 · 非生产运行数据 · 独立部署与统一工作台</text>
 </svg>
